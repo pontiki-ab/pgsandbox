@@ -3,11 +3,11 @@
 A migrated Postgres database per Go test, in one call.
 
 ```sh
-go get github.com/yama6a/pgsandbox
+go get github.com/pontiki-ab/pgsandbox
 ```
 
 ```go
-import "github.com/yama6a/pgsandbox"
+import "github.com/pontiki-ab/pgsandbox"
 
 func TestOrders(t *testing.T) {
     t.Parallel()

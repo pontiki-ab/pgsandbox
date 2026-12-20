@@ -1,4 +1,4 @@
-module github.com/yama6a/pgsandbox
+module github.com/pontiki-ab/pgsandbox
 
 go 1.27.5
 

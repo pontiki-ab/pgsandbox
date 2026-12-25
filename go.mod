@@ -3,7 +3,7 @@ module github.com/pontiki-ab/pgsandbox
 go 1.27.5
 
 require (
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/stretchr/testify v1.12.1
 )
 
